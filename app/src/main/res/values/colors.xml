@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="vitali_mint_green">#A4C9C3</color>
+    <color name="vitali_mint_green_dark">#8BBAB2</color>
+    <color name="vitali_soft_grey">#C5C6CA</color>
+    <color name="vitali_soft_grey_dark">#9C9EA3</color>
+    <color name="vitali_off_white">#F8F9F8</color>
+    <color name="vitali_near_white">#F1F3F1</color>
+    <color name="vitali_pure_white">#FFFFFF</color>
+    <color name="vitali_dark_text">#2A302D</color>
+    <color name="vitali_error_pale_red">#E57373</color>
 </resources>

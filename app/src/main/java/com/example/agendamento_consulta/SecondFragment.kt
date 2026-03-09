@@ -7,6 +7,7 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.navigation.fragment.findNavController
 import com.example.agendamento_consulta.databinding.FragmentSecondBinding
+import com.google.android.material.snackbar.Snackbar
 
 /**
  * A simple [Fragment] subclass as the second destination in the navigation.
@@ -32,7 +33,14 @@ class SecondFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        binding.buttonSecond.setOnClickListener {
+        binding.btnFinalizarAgendamento.setOnClickListener {
+
+            Snackbar.make(
+                binding.root,
+                "Agendamento Finalizado!\nEntraremos em contato para confirmação.",
+                Snackbar.LENGTH_INDEFINITE
+            ).show()
+
             findNavController().navigate(R.id.action_SecondFragment_to_FirstFragment)
         }
     }
